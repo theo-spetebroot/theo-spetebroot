@@ -1,7 +1,8 @@
 # 👋 Salut, moi c'est Théo
 
-💻 Étudiant en développement web
-🚀 Objectif : Développeur full stack
+     💻 Développeur Full-Stack en alternance chez Yuccan
+     🎓 Master Développement Full-Stack @ MyDigital School
+     🐍 Spécialisé Python / Django, à l'aise sur Svelte, React, node.js et TypeScript
 
 ---
 
