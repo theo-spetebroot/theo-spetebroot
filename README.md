@@ -9,19 +9,21 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-![CakePHP](https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge\&logo=cakephp\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
 ## 📌 Projets (en cours)
 
-* 🎮 App multi-jeux : Mastermind, Filler, Labyrinthe (repo privé) 
-* 🎮 [API_Jeu](https://github.com/Tidragon-coder/API_Jeu) - API de jeux avec backend permettant de gérer plusieurs jeux (scores, états, multijoueur) un dashboard, et dans le futur des pages utilisateurs 
+* 🤖 **LLM personnel** : LLM open source auto-hébergé, configurable avec mon propre contexte, d'abord en local puis déployé sur VPS pour un accès à distance
+* 💊 **CEBMED** : refonte complète d'une app mobile de gestion de médicaments pour tout le foyer (nouvelle charte, nouvelle architecture), avec une organisation en sprints
 
 
 ---
