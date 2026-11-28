@@ -24,7 +24,7 @@
 
 ## 📌 Projets (en cours)
 
-* 🤖 **LLM personnel** : LLM open source auto-hébergé, configurable avec mon propre contexte, d'abord en local puis déployé sur VPS pour un accès à distance
+* 🤖 **LLM personnel** : LLM open source auto-hébergé, configurable avec mon propre contexte, d'abord en local puis déployé sur VPS pour un accès à distance (https://github.com/theo-spetebroot/internal-llm)
 * 💊 **CEBMED** : refonte complète d'une app mobile de gestion de médicaments pour tout le foyer (nouvelle charte, nouvelle architecture), avec une organisation en sprints
 
 
